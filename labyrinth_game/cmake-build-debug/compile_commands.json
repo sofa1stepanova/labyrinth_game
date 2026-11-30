@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\C__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\labyrinth_game.dir\\main.cpp.obj -c C:\\Users\\Sofya\\Documents\\labyrinth_game\\main.cpp",
+  "file": "C:/Users/Sofya/Documents/labyrinth_game/main.cpp",
+  "output": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug/CMakeFiles/labyrinth_game.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\C__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\labyrinth_game.dir\\Entity.cpp.obj -c C:\\Users\\Sofya\\Documents\\labyrinth_game\\Entity.cpp",
+  "file": "C:/Users/Sofya/Documents/labyrinth_game/Entity.cpp",
+  "output": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug/CMakeFiles/labyrinth_game.dir/Entity.cpp.obj"
+},
+{
+  "directory": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\C__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\labyrinth_game.dir\\Player.cpp.obj -c C:\\Users\\Sofya\\Documents\\labyrinth_game\\Player.cpp",
+  "file": "C:/Users/Sofya/Documents/labyrinth_game/Player.cpp",
+  "output": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug/CMakeFiles/labyrinth_game.dir/Player.cpp.obj"
+},
+{
+  "directory": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\C__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\labyrinth_game.dir\\Door.cpp.obj -c C:\\Users\\Sofya\\Documents\\labyrinth_game\\Door.cpp",
+  "file": "C:/Users/Sofya/Documents/labyrinth_game/Door.cpp",
+  "output": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug/CMakeFiles/labyrinth_game.dir/Door.cpp.obj"
+},
+{
+  "directory": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\C__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\labyrinth_game.dir\\Maze.cpp.obj -c C:\\Users\\Sofya\\Documents\\labyrinth_game\\Maze.cpp",
+  "file": "C:/Users/Sofya/Documents/labyrinth_game/Maze.cpp",
+  "output": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug/CMakeFiles/labyrinth_game.dir/Maze.cpp.obj"
+},
+{
+  "directory": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\C__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\labyrinth_game.dir\\Game.cpp.obj -c C:\\Users\\Sofya\\Documents\\labyrinth_game\\Game.cpp",
+  "file": "C:/Users/Sofya/Documents/labyrinth_game/Game.cpp",
+  "output": "C:/Users/Sofya/Documents/labyrinth_game/cmake-build-debug/CMakeFiles/labyrinth_game.dir/Game.cpp.obj"
+}
+]
